@@ -1,0 +1,40 @@
+# Project/test inputs and outputs
+00原始文件/
+01成本/
+02报价/
+03其他/
+02历史输出/
+报价Skill参考资料/
+报价Skill定稿测试/
+
+# OCR and conversion caches
+OCR结果/
+OCR测试/
+MarkItDown测试/
+*.ocr.json
+*.ocr.md
+
+# Secrets and local credentials
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*Secret*
+*token*
+*Token*
+
+# Office temporary files
+~$*
+*.tmp
+
+# Python/cache
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

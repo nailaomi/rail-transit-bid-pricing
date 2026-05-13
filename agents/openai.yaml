@@ -1,0 +1,7 @@
+interface:
+  display_name: "智能轨道交通报价审阅"
+  short_description: "两阶段审阅招标文件，复刻价格标投标格式"
+  default_prompt: "Use $rail-transit-bid-pricing to按招标初审或澄清后更新阶段审阅本项目，输出注意事项表、原格式价格标书投标格式Excel和AI分析记录。"
+
+policy:
+  allow_implicit_invocation: true
